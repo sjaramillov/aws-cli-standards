@@ -203,6 +203,9 @@ permiten y en qué contexto.
 - Backups protegen estado y datos requeridos, y una restauración se prueba con frecuencia `___`.
 - Multi-región o multi-clúster se adopta solo cuando RTO/RPO y análisis de fallas justifican complejidad/costo.
 
+Para concretar el control de continuidad, adapta el [ejemplo de DRP para EKS](08-drp-eks.md)
+y conserva el [acta de simulacro](../examples/drp/acta.md) en el repositorio privado de evidencias.
+
 ## 11. FinOps
 
 - Tags de asignación y Cost Categories atribuyen control plane, EC2, storage, red y observabilidad.
@@ -235,6 +238,7 @@ El runbook debe eliminar en orden:
 | EKS-OBS-01 | Auditoría disponible | EKS logs + CloudTrail | Consulta y retención | SecOps | Mensual |
 | EKS-LCM-01 | Versión soportada | Calendario + pipeline | Dashboard y prueba upgrade | Platform | Mensual |
 | EKS-BCP-01 | Restauración probada | Backup/runbook | Evidencia de restore | Platform/App | Según RTO |
+| EKS-BCP-02 | Conmutación y retorno regional | Ensayo con carga y conciliación por ID | Tiempos, confirmaciones, excepciones y acta | App/Continuidad | Según riesgo y tras cambios críticos |
 | EKS-CST-01 | Costo atribuible | Tags/Budgets/Cost Explorer | Reporte y alertas | FinOps | Mensual |
 | EKS-END-01 | Retiro sin residuos | Runbook/inventario | Checklist y consulta billing | Platform/FinOps | Por retiro |
 

@@ -57,6 +57,14 @@ propietario haya autorizado; no uses los capítulos de operación o limpieza com
 Después consulta la [referencia de comandos](docs/referencia-cli.md) y la
 [plantilla de estándar empresarial](docs/07-estandar-empresarial.md).
 
+## Continuidad después del laboratorio
+
+¿Qué pasa si un pedido recibe confirmación y la región falla un segundo después?
+Comienza con la [verificación del incidente de AWS de octubre de 2025](docs/incidente-aws-2025-10.md)
+y sigue el [plan de recuperación para EKS con RTO de 15 minutos y RPO cero](docs/08-drp-eks.md).
+El [ejercicio local](docs/08-drp-eks.md#1-prueba-local-sin-cuenta-de-aws) permite detectar una
+confirmación perdida sin crear recursos. Los objetivos se evalúan por operación y escenario de falla.
+
 ## Inicio rápido, sin crear recursos
 
 Clona el repositorio y ejecuta las comprobaciones locales:

@@ -18,6 +18,7 @@ check-shell:
 
 check-tests:
 	bash tests/shell-scripts.bash
+	python3 tests/test_drp.py
 
 check-template:
 	@AWS_REGION=us-east-1 \

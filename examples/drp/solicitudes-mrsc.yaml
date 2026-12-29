@@ -1,0 +1,38 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Tabla nueva de solicitudes sinteticas. Una sola pila en us-east-2.
+Rules:
+  RegionDeGestion:
+    Assertions:
+      - Assert:
+          Fn::Equals:
+            - Ref: AWS::Region
+            - us-east-2
+        AssertDescription: Crear una sola pila en us-east-2.
+Resources:
+  Solicitudes:
+    Type: AWS::DynamoDB::GlobalTable
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      MultiRegionConsistency: STRONG
+      AttributeDefinitions:
+        - AttributeName: id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: id
+          KeyType: HASH
+      Replicas:
+        - Region: us-east-1
+          PointInTimeRecoverySpecification:
+            PointInTimeRecoveryEnabled: true
+        - Region: us-east-2
+          PointInTimeRecoverySpecification:
+            PointInTimeRecoveryEnabled: true
+      GlobalTableWitnesses:
+        - Region: us-west-2
+Outputs:
+  NombreTabla:
+    Description: Nombre compartido por las dos replicas.
+    Value:
+      Ref: Solicitudes

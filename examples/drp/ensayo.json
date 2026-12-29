@@ -1,0 +1,22 @@
+{
+  "impacto": "2026-01-10T12:00:00Z",
+  "deteccion": "2026-01-10T12:01:15Z",
+  "decision": "2026-01-10T12:03:40Z",
+  "destino_verificado": "2026-01-10T12:05:40Z",
+  "cambio_ruta": "2026-01-10T12:06:10Z",
+  "estable_desde": "2026-01-10T12:09:30Z",
+  "verificacion_final": "2026-01-10T12:11:30Z",
+  "slo_cumplido_en_b": true,
+  "pendientes": [],
+  "confirmadas": [
+    ["op-01", "pedido-azul"],
+    ["op-02", "pedido-rojo"],
+    ["op-02", "pedido-rojo"],
+    ["op-03", "pedido-verde"]
+  ],
+  "recuperadas": [
+    ["op-03", "pedido-verde"],
+    ["op-01", "pedido-azul"],
+    ["op-02", "pedido-rojo"]
+  ]
+}
