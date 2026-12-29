@@ -88,6 +88,7 @@ def main() -> int:
     yaml_paths = sorted((REPO_ROOT / ".github").rglob("*.yml"))
     yaml_paths.extend(sorted((REPO_ROOT / ".github").rglob("*.yaml")))
     yaml_paths.append(REPO_ROOT / "examples" / "workloads" / "hello.yaml")
+    yaml_paths.append(REPO_ROOT / "examples" / "drp" / "solicitudes-mrsc.yaml")
 
     try:
         for path in yaml_paths:
